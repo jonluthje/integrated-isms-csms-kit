@@ -1,0 +1,8 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad=.12,nodesep=.18,ranksep=.24]; node [shape=box,style="rounded,filled",fillcolor="#F3F5F7",color="#1B4D7E",fontname="Public Sans",fontsize=10,margin=".14,.09"]; edge [color="#535D68",arrowsize=.65]; a[label="Service criticality (BIA tier)
+impact over time, MTPD, RTO; operator's own criteria"]; b[label="Entity criticality (sector tool)
+E-CAT, G-CAT or SOCI s 5 test, as reported"]; c[label="Scoped scenario / inherent risk
+approved consequence and likelihood criteria
+threat assessed in likelihood only"]; d[label="Service tolerances
+MAO at or below MTPD, RPO and minimum service"]; e[label="Control and engineering barrier assurance
+Evidence of coverage, effectiveness and recovery"]; f[label="Residual risk / resilience result
+Unassessed until sufficient evidence",fillcolor="#D9E4EF"]; g[label="Legal, safety and delegation gates"]; h[label="Treat · accept within authority · escalate · invest"]; {rank=same;a b} a->c; a->d; b->e; {c d}->e; e->f->g->h; label="© 2026 Jon Luthje · CC BY 4.0 · Independent work; not endorsed by any government or employer"; labelloc=b; labeljust=r; fontsize=8; fontname="Public Sans"; fontcolor="#535D68"; }

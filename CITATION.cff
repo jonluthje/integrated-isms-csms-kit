@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+date-released: "2026-12-26"
+message: "If you use this kit, please cite it as below."
+type: dataset
+title: "Integrated ISMS/CSMS kit for critical infrastructure"
+version: "1.0"
+license: CC-BY-4.0
+authors:
+  - family-names: Luthje
+    given-names: Jon
+    orcid: "https://orcid.org/0009-0002-8345-5192"
+repository-code: "https://github.com/jonluthje/integrated-isms-csms-kit"
+abstract: >-
+  An open toolkit for running information security and OT cyber security in
+  critical infrastructure as one management system: ISO/IEC 27001 across IT
+  and OT, ISO 22301 for resilience, IEC 62443 for the OT security programme,
+  and the CIRMP framework pathways as lenses on one control catalogue and one
+  evidence model. Editions for electricity generation, transmission, gas and
+  water, each with a worked workbook for a synthetic reference operator,
+  and every requirement cited to its published source. Independent work in
+  a private capacity. Not endorsed by any government, employer or operator.
+keywords:
+  - critical infrastructure
+  - ISO/IEC 27001
+  - IEC 62443
+  - OT security
+  - CIRMP
+  - SOCI Act
+  - cyber governance
+# Independent work in a private capacity. Not endorsed by any government, employer or operator.
