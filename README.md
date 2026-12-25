@@ -2,11 +2,13 @@
 
 Frameworks are complicated. The questions aren't.
 
-An open toolkit for running information security and OT cyber security in critical infrastructure as one system: ISO/IEC 27001 as the management system across IT and OT, ISO 22301 for resilience, IEC 62443 for the OT security programme, and the CIRMP framework pathways as lenses on one control catalogue and one evidence model.
+Many organisations run a separate system for every framework they answer to: enterprise risk, the regulator's framework, ISO 27001, the OT security programme. There's nothing wrong with any of them, but they're run independently, on different input criteria, and someone has to reconcile them. This kit shows how to integrate them.
+
+It's an open toolkit for running information security and OT cyber security in critical infrastructure as one system: ISO/IEC 27001 as the management system across IT and OT, ISO 22301 for resilience, IEC 62443 for the OT security programme, and the CIRMP framework pathways as lenses on one control catalogue and one evidence model.
 
 ## Seven questions
 
-Everything in the kit answers seven questions, asked for one critical service at a time:
+The questions work for any organisation. Ask them one critical service at a time. The worked examples answer them for critical infrastructure operators:
 
 1. What must we comply with?
 2. What do we have that matters?
@@ -22,22 +24,34 @@ Each edition's START_HERE.md shows where the kit answers each one, and the worke
 
 - **Worked, not blank.** Each edition pairs a blank master workbook with a worked workbook, documents and examples completed for a synthetic reference operator, so you can see the judgement calls, not just the boxes.
 - **Every requirement traces to its source.** Each edition's Citation Register (01 Method) lists every requirement row with its sources. Audit it line by line, or argue with it line by line.
-- **IT and OT in one system.** One risk method, one control catalogue, one evidence model.
+- **IT and OT in one system.** One control catalogue, one evidence model and one risk method, which draws on ISO 31000 as well as ISO/IEC 27005 so cyber risk can sit beside the rest of the business's risks.
 - **Criticality you can defend.** Service criticality is a business impact analysis to ISO 22301. Entity criticality is recorded as the AEMO tool reports it in the energy editions (E-CAT or G-CAT) and as the SOCI Act s 5 classification in the water edition. The kit never scores you.
 - **A workbook that checks itself.** Live checks flag, for example, a closure without an effectiveness check, a report approved with returns outstanding, or a High risk with no acceptance.
 
+## How I made it
+
+I designed the system and the prompts. AI did the drafting.
+
+A second AI model then tried to break it. It checked the facts against the legislation, opened the workbooks, and tried to do each role's job using only the kit. Every finding was checked against the sources, fixed and sent back. That took 27 release candidates.
+
+The method works for anything like this: one model drafts, another attacks, someone who knows the subject decides, and every requirement needs a source.
+
 ## Who this is for
 
-Australian critical infrastructure operators in electricity generation, electricity transmission, bulk water and gas transmission, and the people who advise or audit them. The obligations are Commonwealth law (the SOCI Act and CIRMP Rules first) and Queensland law; outside Queensland, replace the state layer.
+Anyone who has to answer the seven questions and wants the answers in one place.
 
-It assumes a named ISMS manager, an OT security lead, a sponsor in top management and access to legal advice. It isn't built for small businesses, or for organisations without operational technology.
+- **Critical infrastructure operators, and the people who advise or audit them.** The four editions are written for you: electricity generation, electricity transmission, gas transmission and bulk water. The Commonwealth and Queensland obligations are already in them. Outside Queensland, replace the state layer.
+- **Other organisations that run industrial systems,** such as manufacturing or mining. The method, controls, workbook and templates carry over. Start from the closest edition and swap in your own obligations.
+- **Everyone else.** The questions, the risk method and the information security side carry over too. Swap in your own obligations and leave out the OT parts.
+
+You'll need someone to run it, a sponsor in top management and access to legal advice, plus an OT security lead if you run OT. If you're a small team, start with the seven questions and the worked example, not the whole kit.
 
 ## Status and limits
 
+- Not legal, regulatory or audit advice. Confirm every obligation for your own assets with the source and your advisers.
 - Release v1.0 has had no independent review by an ISO/IEC 27001 auditor, an OT and CIRMP practitioner or a lawyer.
 - No operator has run the twelve-week adoption plan. The timing is an estimate.
 - ISO and IEC clauses are cited from published contents and public material, and haven't been checked against licensed copies.
-- Drafted with AI assistance and directed by the author; not independently reviewed.
 
 Each edition's `RELEASE_NOTES.md` lists the known limitations in full.
 
