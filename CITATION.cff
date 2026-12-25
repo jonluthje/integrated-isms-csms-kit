@@ -4,6 +4,7 @@ message: "If you use this kit, please cite it as below."
 type: dataset
 title: "Integrated ISMS/CSMS kit for critical infrastructure"
 version: "1.0"
+doi: 10.5281/zenodo.25643153
 license: CC-BY-4.0
 authors:
   - family-names: Luthje

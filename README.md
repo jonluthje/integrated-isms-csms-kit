@@ -93,7 +93,7 @@ Issues are welcome, and corrections can also be sent to jon@jonluthje.com. Pleas
 
 ## Licence and citation
 
-CC BY 4.0 for the kit's own material. NOTICE.md lists each third-party source, its owner and terms. To cite the kit, use CITATION.cff.
+CC BY 4.0 for the kit's own material. NOTICE.md lists each third-party source, its owner and terms. To cite the kit, use CITATION.cff or the DOI: [10.5281/zenodo.25643153](https://doi.org/10.5281/zenodo.25643153).
 
 https://github.com/jonluthje/integrated-isms-csms-kit
 
